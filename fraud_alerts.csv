@@ -1,0 +1,8 @@
+transactionId,riskScore,severity,reason
+TX-001,80.0,HIGH,HighAmountRule (+45.0); LocationMismatchRule (+35.0)
+TX-002,80.0,HIGH,HighAmountRule (+45.0); LocationMismatchRule (+35.0)
+TX-003,35.0,LOW,LocationMismatchRule (+35.0)
+TX-005,40.0,MEDIUM,VelocityRule (+40.0)
+TX-006,40.0,MEDIUM,VelocityRule (+40.0)
+TX-007,40.0,MEDIUM,VelocityRule (+40.0)
+TX-008,40.0,MEDIUM,VelocityRule (+40.0)
