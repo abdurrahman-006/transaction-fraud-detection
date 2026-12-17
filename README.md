@@ -30,7 +30,7 @@ transaction-fraud-detection/
     ├── service/      # FraudDetectionEngine
     ├── io/           # TransactionFileManager, InvalidTransactionException
     └── ui/           # FraudDashboardView
+```
 
-## Documentation
-
+## UML Diagram
 - [UML (PDF)](uml.pdf)
